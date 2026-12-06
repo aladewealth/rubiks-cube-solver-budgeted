@@ -1,0 +1,20 @@
+Rubik's Cube solver entry for make.fun bounty rubiks-cube-solver-01-run-20261206.
+
+Attribution:
+
+- min2phase.js
+  A JavaScript port of Chen Shuang's min2phase two-phase Rubik's Cube solver,
+  maintained by the cubing community at https://github.com/cubing/min2phase.js
+  (originally cs0x7f/min2phase-js), licensed GPL-3.0-or-later.
+  This entry ships a modified copy, documented in the file header: move and
+  pruning tables are kept in typed arrays for speed, and the search takes a
+  node budget so results never depend on the wall clock. The entry's own
+  driving code in main.ts and the README are MIT.
+
+- cube.mjs
+  The kit's subject model, from make.fun's own entry kit
+  (baselines/two-phase/cube.mjs), kept unmodified, with its header and license
+  notice intact (MIT).
+
+main.ts and README.md: (c) 2026, MIT. min2phase.js remains under its GPL-3.0-or-later
+license as stated above.
